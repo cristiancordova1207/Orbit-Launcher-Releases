@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.1",
-  "size": 158744713,
-  "sha256": "a1c418080d8324f2d6a6581ae863487af3238782aad1b438739e4b5701df6fd9",
-  "notes": "Actualización automática al abrir el programa",
-  "url": "https://github.com/cristiancordova1207/Orbit-Launcher-Releases/releases/download/v1.0.1/Orbit-Launcher-1.0.1.zip"
+  "version": "1.0.2",
+  "size": 158748661,
+  "sha256": "55e19dd6cba4f869c4f24bfbd9a519e04fa06a35f400e4a743fe58385e5b17a7",
+  "notes": "Clic en un navegador abierto para traerlo al frente, lápiz para editar, generador de usuario/correo/contraseña y botón Enviar cuenta a QuickClip",
+  "url": "https://github.com/cristiancordova1207/Orbit-Launcher-Releases/releases/download/v1.0.2/Orbit-Launcher-1.0.2.zip"
  }
 }
