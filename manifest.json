@@ -1,0 +1,9 @@
+{
+ "launcher": {
+  "version": "1.0.0",
+  "size": 158744715,
+  "sha256": "9ac293062ec7439d704fbab22d437f28ce33a9c396cc47137d5315057bfa30b4",
+  "notes": "Primera versión: perfiles Chromium independientes, listas, varias páginas de inicio y actualización automática",
+  "url": "https://github.com/cristiancordova1207/Orbit-Launcher-Releases/releases/download/v1.0.0/Orbit-Launcher-1.0.0.zip"
+ }
+}
