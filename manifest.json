@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.3",
-  "size": 158748793,
-  "sha256": "13943bd3d5f5ad41a65259a4fb0e06278b5988df95381eed3b1187d416dc1f72",
-  "notes": "Enviar cuenta a QuickClip conectado con QuickClip para PC",
-  "url": "https://github.com/cristiancordova1207/Orbit-Launcher-Releases/releases/download/v1.0.3/Orbit-Launcher-1.0.3.zip"
+  "version": "1.0.4",
+  "size": 158749572,
+  "sha256": "0225e6317f49bdbe3a657838a4160dfb184dca73d7994f0f45e007f6b38aaca0",
+  "notes": "Contraseña común para todos los perfiles (Configuración) y logo sin sombra",
+  "url": "https://github.com/cristiancordova1207/Orbit-Launcher-Releases/releases/download/v1.0.4/Orbit-Launcher-1.0.4.zip"
  }
 }
