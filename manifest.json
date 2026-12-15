@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.5",
-  "size": 158749640,
-  "sha256": "6c008a230f24513b6b5f91adb2f16732bbf2cab5708d99221ca748c700728cdd",
-  "notes": "La contraseña común ya aparece puesta al crear un perfil nuevo",
-  "url": "https://github.com/cristiancordova1207/Orbit-Launcher-Releases/releases/download/v1.0.5/Orbit-Launcher-1.0.5.zip"
+  "version": "1.0.6",
+  "size": 158749645,
+  "sha256": "1afab3048de656d785a53954412d8cf614aca1e3ab1f7ee97a80e14958891561",
+  "notes": "Botón de celular en cada perfil para enviar la cuenta a QuickClip",
+  "url": "https://github.com/cristiancordova1207/Orbit-Launcher-Releases/releases/download/v1.0.6/Orbit-Launcher-1.0.6.zip"
  }
 }
