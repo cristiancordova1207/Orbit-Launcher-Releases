@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.6",
-  "size": 158749645,
-  "sha256": "1afab3048de656d785a53954412d8cf614aca1e3ab1f7ee97a80e14958891561",
-  "notes": "Botón de celular en cada perfil para enviar la cuenta a QuickClip",
-  "url": "https://github.com/cristiancordova1207/Orbit-Launcher-Releases/releases/download/v1.0.6/Orbit-Launcher-1.0.6.zip"
+  "version": "1.0.7",
+  "size": 158750616,
+  "sha256": "60d780fa016ec74a217015d3f7d81cf5ff3b26fbfd7af85fea553de0f1e59783",
+  "notes": "Al enviar a QuickClip eliges el tipo de cuenta (Discord, Google, Steam…)",
+  "url": "https://github.com/cristiancordova1207/Orbit-Launcher-Releases/releases/download/v1.0.7/Orbit-Launcher-1.0.7.zip"
  }
 }
