@@ -1,9 +1,9 @@
 {
  "launcher": {
-  "version": "1.0.7",
-  "size": 158750616,
-  "sha256": "60d780fa016ec74a217015d3f7d81cf5ff3b26fbfd7af85fea553de0f1e59783",
-  "notes": "Al enviar a QuickClip eliges el tipo de cuenta (Discord, Google, Steam…)",
-  "url": "https://github.com/cristiancordova1207/Orbit-Launcher-Releases/releases/download/v1.0.7/Orbit-Launcher-1.0.7.zip"
+  "version": "1.0.8",
+  "size": 158752193,
+  "sha256": "88dd6a2ec8cff2327880551b3915c6f85a8785438674b6e0f8ece894a34cf89e",
+  "notes": "Nuevo: botón para sacar el token de Discord de cada perfil y pegarlo en Coreus Chat.",
+  "url": "https://github.com/cristiancordova1207/Orbit-Launcher-Releases/releases/download/v1.0.8/Orbit-Launcher-1.0.8.zip"
  }
 }
